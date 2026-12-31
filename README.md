@@ -4,6 +4,8 @@
 
 **How are sales trending, who buys, what sells, who sells it, and how fast does it ship?** This Power BI report answers those five questions on the Northwind Traders database, with seven linked pages, slicers and tooltips.
 
+**Skills:** Power BI, DAX, Power Query, dashboard design, KPI reporting
+
 ---
 
 ## Dashboard tour
